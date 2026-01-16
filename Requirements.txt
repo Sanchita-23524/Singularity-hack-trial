@@ -1,0 +1,9 @@
+crewai
+streamlit
+google-generativeai
+langchain-google-genai
+googlesearch-python
+beautifulsoup4
+playwright
+requests
+

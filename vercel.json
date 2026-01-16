@@ -1,0 +1,9 @@
+# Frontend Configuration for Vercel Deployment
+
+{
+  "buildCommand": "echo 'No build needed for static files'",
+  "outputDirectory": "frontend",
+  "env": {
+    "NEXT_PUBLIC_API_BASE_URL": "@api_base_url"
+  }
+}
